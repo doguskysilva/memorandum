@@ -20,18 +20,18 @@ src/
 
 ## Commands
 
-| Command | Description |
-| --- | --- |
-| `bun run dev` | Start the Vite dev server |
-| `bun run build` | Type-check and build for production into `dist/` |
-| `bun run preview` | Serve the production build locally |
-| `bun test` | Not used. Run `bun run test` (Vitest) instead |
-| `bun run test` | Run the unit tests once with Vitest |
-| `bun run test:unit` | Run Vitest in watch mode |
-| `bun run type-check` | Type-check with `vue-tsc --build` |
-| `bun run lint` | Run oxlint and ESLint (both apply `--fix`) |
-| `bun run format` | Format the project with `bun fmt` |
-| `bun run format:check` | Check formatting without writing files |
+| Command                | Description                                      |
+| ---------------------- | ------------------------------------------------ |
+| `bun run dev`          | Start the Vite dev server                        |
+| `bun run build`        | Type-check and build for production into `dist/` |
+| `bun run preview`      | Serve the production build locally               |
+| `bun test`             | Not used. Run `bun run test` (Vitest) instead    |
+| `bun run test`         | Run the unit tests once with Vitest              |
+| `bun run test:unit`    | Run Vitest in watch mode                         |
+| `bun run type-check`   | Type-check with `vue-tsc --build`                |
+| `bun run lint`         | Run oxlint and ESLint (both apply `--fix`)       |
+| `bun run format`       | Format the project with `bun fmt`                |
+| `bun run format:check` | Check formatting without writing files           |
 
 ## Key Features
 
