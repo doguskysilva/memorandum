@@ -15,21 +15,23 @@ src/
 
 ## Requirements
 
-- Node.js 26 (LTS), see `.nvmrc`. The `engines` field in `package.json` lists the other supported Node.js lines.
-- Install with `npm ci`.
+- Bun 1.5.0, pinned through the `packageManager` field in `package.json`.
+- Install with `bun install --frozen-lockfile`. The project scripts run through `bun run`, and Node.js is not needed to run them.
 
 ## Commands
 
 | Command | Description |
 | --- | --- |
-| `npm run dev` | Start the Vite dev server |
-| `npm run build` | Type-check and build for production into `dist/` |
-| `npm run preview` | Serve the production build locally |
-| `npm test` | Run the unit tests once with Vitest |
-| `npm run test:unit` | Run Vitest in watch mode |
-| `npm run type-check` | Type-check with `vue-tsc --build` |
-| `npm run lint` | Run oxlint and ESLint (both apply `--fix`) |
-| `npm run format` | Format `src/` with Prettier |
+| `bun run dev` | Start the Vite dev server |
+| `bun run build` | Type-check and build for production into `dist/` |
+| `bun run preview` | Serve the production build locally |
+| `bun test` | Not used. Run `bun run test` (Vitest) instead |
+| `bun run test` | Run the unit tests once with Vitest |
+| `bun run test:unit` | Run Vitest in watch mode |
+| `bun run type-check` | Type-check with `vue-tsc --build` |
+| `bun run lint` | Run oxlint and ESLint (both apply `--fix`) |
+| `bun run format` | Format the project with `bun fmt` |
+| `bun run format:check` | Check formatting without writing files |
 
 ## Key Features
 

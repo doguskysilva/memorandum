@@ -2,6 +2,7 @@
   "name": "vue-todo",
   "version": "0.0.0",
   "private": true,
+  "packageManager": "bun@1.5.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,7 +15,8 @@
     "lint:oxlint": "oxlint . --fix --ignore-path .gitignore",
     "lint:eslint": "eslint . --fix",
     "lint": "run-s lint:*",
-    "format": "prettier --write src/"
+    "format": "bun fmt",
+    "format:check": "bun fmt --check"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
@@ -35,14 +37,12 @@
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-oxlint": "^1.100.0",
     "eslint-plugin-vue": "^10.14.0",
     "jiti": "^2.7.0",
     "jsdom": "^31.3.0",
     "npm-run-all2": "^9.1.0",
     "oxlint": "^1.100.0",
-    "prettier": "^3.10.3",
     "typescript": "~6.0.3",
     "vite": "^8.4.6",
     "vite-plugin-vue-devtools": "^8.2.1",
