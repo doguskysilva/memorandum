@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { useUserStore } from '@/stores/user'
-import { ref } from 'vue';
-import UserDialog from './UserDialog.vue';
-import { createUser } from '@/domain/logic/user';
+import { ref } from 'vue'
+import UserDialog from './UserDialog.vue'
+import { createUser } from '@/domain/logic/user'
 defineProps<{
   msg: string
 }>()
@@ -18,7 +18,6 @@ const handleUserSubmit = (name: string) => {
 const closeDialog = () => {
   showDialog.value = false
 }
-
 </script>
 
 <template>

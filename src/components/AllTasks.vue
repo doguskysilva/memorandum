@@ -1,37 +1,37 @@
 <script setup lang="ts">
-import { useTaskStore } from '@/stores/task';
-import { completeTask, composeTask, filterTasksCompletedBeforeToday, sortTasksByCompleted, sortTasksByCreatedAt } from '@/domain/logic/task';
-import { type Task } from '@/domain/models/task';
-import { computed } from 'vue';
-import TaskItem from './TaskItem.vue';
-import TaskCreator from './TaskCreator.vue';
+import { useTaskStore } from '@/stores/task'
+import {
+  completeTask,
+  composeTask,
+  filterTasksCompletedBeforeToday,
+  sortTasksByCompleted,
+  sortTasksByCreatedAt,
+} from '@/domain/logic/task'
+import { type Task } from '@/domain/models/task'
+import { computed } from 'vue'
+import TaskItem from './TaskItem.vue'
+import TaskCreator from './TaskCreator.vue'
 
-const taskStore = useTaskStore();
+const taskStore = useTaskStore()
 
 const sortedTasks = computed(() =>
-  sortTasksByCompleted(
-    sortTasksByCreatedAt(
-      filterTasksCompletedBeforeToday(taskStore.tasks)
-    )
-  )
+  sortTasksByCompleted(sortTasksByCreatedAt(filterTasksCompletedBeforeToday(taskStore.tasks))),
 )
 
 const handleTaskSubmit = ({ title, priority }: Partial<Task>) => {
   if (title && priority) {
-    taskStore.addTask(composeTask(title, priority));
+    taskStore.addTask(composeTask(title, priority))
   } else {
-    console.error('Task title and priority are required');
+    console.error('Task title and priority are required')
   }
 }
 
 const handleCompleteTask = (task: Task) => {
-  taskStore.updateTask(
-    completeTask(task)
-  );
+  taskStore.updateTask(completeTask(task))
 }
 
 const handleRemoveTask = (task: Task) => {
-  taskStore.removeTask(task);
+  taskStore.removeTask(task)
 }
 </script>
 
@@ -41,8 +41,13 @@ const handleRemoveTask = (task: Task) => {
     <TaskCreator v-on:create="handleTaskSubmit" />
     <ul role="list" class="divide-y divide-gray-100 dark:divide-gray-800 mt-4">
       <TransitionGroup name="list" tag="ul">
-        <TaskItem v-for="task in sortedTasks" :key="task.id" :task="task" v-on:complete="handleCompleteTask"
-          v-on:remove="handleRemoveTask" />
+        <TaskItem
+          v-for="task in sortedTasks"
+          :key="task.id"
+          :task="task"
+          v-on:complete="handleCompleteTask"
+          v-on:remove="handleRemoveTask"
+        />
       </TransitionGroup>
     </ul>
   </div>
