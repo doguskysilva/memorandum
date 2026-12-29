@@ -24,7 +24,7 @@ const closeDialog = () => {
   <div class="greetings text-center lg:text-left p-4">
     <h1 class="text-4xl mb-4">{{ msg }}</h1>
     <h3 v-if="userStore.user" class="text-lg">
-      Welcome {{ userStore.user.name.split(' ')[0] }}, to your VueTodo App!
+      Welcome {{ userStore.user.name.split(' ')[0] }}, to your Memorandum App!
     </h3>
     <UserDialog v-if="showDialog" @submit="handleUserSubmit" @close="closeDialog" />
   </div>

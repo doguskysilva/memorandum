@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "vue-todo",
+      "name": "memorandum",
       "dependencies": {
         "@tailwindcss/vite": "^4.3.5",
         "pinia": "^4.1.1",

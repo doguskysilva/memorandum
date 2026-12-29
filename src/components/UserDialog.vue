@@ -56,7 +56,7 @@ const submit = () => {
 
               <div class="mt-3 text-center sm:ml-4 sm:mt-0 sm:text-left w-full">
                 <h3 class="text-base font-semibold leading-6 text-gray-900 dark:text-white">
-                  Welcome to Todo App
+                  Welcome to Memorandum
                 </h3>
                 <div class="mt-2">
                   <p class="text-sm text-gray-500 dark:text-gray-400">
