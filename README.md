@@ -13,6 +13,24 @@ src/
 ├── stores/ # Pinia stores
 └── test-utils/ # Testing utilities
 
+## Requirements
+
+- Node.js 26 (LTS), see `.nvmrc`. The `engines` field in `package.json` lists the other supported Node.js lines.
+- Install with `npm ci`.
+
+## Commands
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite dev server |
+| `npm run build` | Type-check and build for production into `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm test` | Run the unit tests once with Vitest |
+| `npm run test:unit` | Run Vitest in watch mode |
+| `npm run type-check` | Type-check with `vue-tsc --build` |
+| `npm run lint` | Run oxlint and ESLint (both apply `--fix`) |
+| `npm run format` | Format `src/` with Prettier |
+
 ## Key Features
 
 - Task management with priority levels
